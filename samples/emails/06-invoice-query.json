@@ -1,0 +1,7 @@
+{
+  "messageId": "<sample-06@demo.email-triage-ai>",
+  "from": { "name": "Tom Barker", "address": "tom.barker@example.net" },
+  "subject": "Charged twice for invoice INV-20418",
+  "body": "Hello,\n\nI paid invoice INV-20418 (£186.00, boiler service) by bank transfer on 1 December, but my bank statement shows the payment has gone out twice. Could you check and refund the duplicate payment please?\n\nThanks,\nTom Barker\n07700 900533",
+  "receivedAt": "2026-12-07T09:02:00Z"
+}

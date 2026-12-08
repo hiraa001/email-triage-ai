@@ -1,0 +1,7 @@
+{
+  "messageId": "<sample-03@demo.email-triage-ai>",
+  "from": { "name": "Grace Whitfield", "address": "grace.whitfield@example.org" },
+  "subject": "Dripping tap in bathroom",
+  "body": "Hello,\n\nThe hot tap on our bathroom basin has been dripping for a couple of weeks and is getting worse. It isn't urgent but we'd like it fixed.\n\nAny weekday morning next week would suit us. We're at 27 Beech Road, Harrogate HG2 0LE, phone 07700 900227.\n\nMany thanks,\nGrace Whitfield",
+  "receivedAt": "2026-12-07T10:15:00Z"
+}

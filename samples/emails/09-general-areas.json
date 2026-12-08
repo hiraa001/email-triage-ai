@@ -1,0 +1,7 @@
+{
+  "messageId": "<sample-09@demo.email-triage-ai>",
+  "from": { "name": "Owen Price", "address": "owen.price@example.org" },
+  "subject": "Do you cover Knaresborough?",
+  "body": "Hi, I've just moved to Knaresborough and a neighbour recommended you. Do you cover this area, and are you open on Saturdays? Nothing needs doing right now, just asking for future reference. Thanks, Owen",
+  "receivedAt": "2026-12-05T11:40:00Z"
+}

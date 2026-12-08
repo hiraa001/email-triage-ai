@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inbox Triage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">✉</span>
+        <span class="brand-name">Inbox Triage</span>
+        <span
+          id="demo-pill"
+          class="pill pill-demo"
+          hidden
+          title="Results come from recorded fixtures. No AI calls are made and no email is sent."
+          >Demo mode</span
+        >
+      </div>
+      <div class="stats" id="stats" aria-live="polite"></div>
+      <div class="topbar-actions">
+        <span class="model" id="model"></span>
+        <button id="ingest" class="btn btn-ghost" type="button">Check inbox</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="inbox" aria-label="Inbox">
+        <form class="filters" id="filters">
+          <input
+            type="search"
+            name="q"
+            placeholder="Search sender, subject, summary"
+            aria-label="Search"
+          />
+          <div class="filter-row">
+            <select name="priority" aria-label="Priority">
+              <option value="">All priorities</option>
+            </select>
+            <select name="category" aria-label="Category">
+              <option value="">All categories</option>
+            </select>
+            <select name="status" aria-label="Review status">
+              <option value="">Any status</option>
+              <option value="pending_review">Needs review</option>
+              <option value="approved">Approved</option>
+              <option value="rejected">Rejected</option>
+              <option value="no_draft">No reply needed</option>
+            </select>
+          </div>
+        </form>
+        <ul class="email-list" id="list" aria-live="polite"></ul>
+      </section>
+
+      <section class="detail" id="detail" aria-label="Selected email">
+        <div class="empty">Select an email to see its triage and draft reply.</div>
+      </section>
+    </main>
+
+    <template id="detail-template">
+      <article class="card">
+        <div class="detail-head">
+          <div>
+            <h1 class="subject" data-field="subject"></h1>
+            <p class="from" data-field="from"></p>
+          </div>
+          <div class="badges" data-field="badges"></div>
+        </div>
+        <div class="alert" data-field="alert" hidden></div>
+        <p class="summary" data-field="summary"></p>
+      </article>
+
+      <div class="grid-2">
+        <article class="card">
+          <h2>Extracted details</h2>
+          <dl class="fields" data-field="fields"></dl>
+        </article>
+        <article class="card">
+          <h2>Why this priority</h2>
+          <ol class="reasons" data-field="reasons"></ol>
+          <p class="sla" data-field="sla"></p>
+        </article>
+      </div>
+
+      <article class="card" data-field="draft-card">
+        <div class="draft-head">
+          <h2>Draft reply</h2>
+          <span class="status" data-field="draft-status"></span>
+        </div>
+        <textarea data-field="draft" rows="11" aria-label="Draft reply"></textarea>
+        <p class="hint">
+          Nothing is sent automatically. Approving marks the reply as ready for a person to send.
+        </p>
+        <div class="actions">
+          <button class="btn btn-primary" data-action="approve" type="button">Approve</button>
+          <button class="btn" data-action="save" type="button">Save edit</button>
+          <button class="btn btn-danger" data-action="reject" type="button">Reject</button>
+          <button class="btn btn-ghost" data-action="regenerate" type="button">Redraft</button>
+        </div>
+      </article>
+
+      <details class="card original">
+        <summary>Original email</summary>
+        <pre data-field="body"></pre>
+      </details>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

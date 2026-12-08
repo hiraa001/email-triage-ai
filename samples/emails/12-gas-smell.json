@@ -1,0 +1,7 @@
+{
+  "messageId": "<sample-12@demo.email-triage-ai>",
+  "from": { "name": "Mrs Joan Patel", "address": "joan.patel@example.com" },
+  "subject": "Smell of gas near the boiler",
+  "body": "Hello, there is a smell of gas in the kitchen near the boiler this morning. It is stronger when the heating comes on. Can someone come out today? 5 Rowan Court, Leeds LS17 7HN. Tel 07700 900784. Joan Patel",
+  "receivedAt": "2026-12-08T08:05:00Z"
+}
