@@ -2,7 +2,6 @@
 
 **AI triage for a shared service inbox.** It reads each incoming email, sorts it into a category, pulls out the details a coordinator needs, sets an explainable priority and drafts a reply. A person approves every reply. Nothing is ever sent automatically.
 
-[![CI](https://github.com/hiraa001/email-triage-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/hiraa001/email-triage-ai/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Node 20 | 22](https://img.shields.io/badge/node-20%20%7C%2022-339933)
 ![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178c6)
